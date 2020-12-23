@@ -6,3 +6,5 @@
 * Server coverage https://music.dergunov.net/dev/coverage/server
 * Mobile coverage https://music.dergunov.net/dev/coverage/mobile
 * Web coverage https://music.dergunov.net/dev/coverage/web
+
+* APK file https://music.dergunov.net/dev/outputs
