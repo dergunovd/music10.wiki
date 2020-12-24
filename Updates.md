@@ -4,3 +4,4 @@
 * Loader when load mp3 for mobile(#22)
 * Add documentation (#16)
 * AppMetrika for mobile (#23)
+* Reset game when press logo (#25)
