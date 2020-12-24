@@ -5,3 +5,7 @@
 * Add documentation (#16)
 * AppMetrika for mobile (#23)
 * Reset game when press logo (#25)
+
+# 2020-12-25
+* ui-common package (#18)
+* fix progress (#28)
