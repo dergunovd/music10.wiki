@@ -12,4 +12,4 @@
 
 # 2020-12-26
 * REST doc for server (#15)
-* WS for for server (#16)
+* WS doc for server (#16)
